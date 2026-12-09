@@ -26,7 +26,10 @@ const categories = [
     <div class="tech-glow" aria-hidden="true"></div>
     <div class="wrap">
       <p class="eyebrow eyebrow--on-dark" data-reveal>Education &middot; AIIT<span class="tech-cursor" aria-hidden="true"></span></p>
-      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">Technology knowledge. Practical possibilities.</h1>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">
+        <span class="visually-hidden">Technology knowledge. Practical possibilities.</span>
+        <span class="type-target" data-typewriter aria-hidden="true">Technology knowledge. Practical possibilities.</span>
+      </h1>
       <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
         Through AIIT, the Azraa Institute of Information Technology,
         AZRAA Group extends its portfolio into technology education,
@@ -58,18 +61,136 @@ const categories = [
         <BrowserMockup
           src="/images/portfolio/aiit/aiit-homepage-desktop.webp"
           alt="The AIIT homepage, showing its hero introduction and primary navigation"
-          width={1440}
-          height={1000}
-          class="showcase__primary"
+          width={1732}
+          height={944}
         />
         <BrowserMockup
           src="/images/portfolio/aiit/aiit-course-catalogue.webp"
           alt="The AIIT course catalogue, showing course categories and listings"
-          width={1440}
-          height={1000}
-          class="showcase__secondary"
+          width={1712}
+          height={946}
         />
       </div>
+    </div>
+  </section>
+
+  <section class="section section--tight mission">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Mission &amp; Vision</p>
+          <h2 class="mission__h2">Why AIIT exists, and where it's going</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">01</span>
+      </div>
+      <div class="mission__grid">
+        <div class="mission__card" data-reveal style="--reveal-delay: 0.06s">
+          <p class="tag">Mission</p>
+          <h3 class="mission__h3">Practical skills for the fast-evolving digital world</h3>
+          <p class="mission__p">
+            AIIT's mission is to help students, developers and
+            professionals gain practical knowledge and real-world skills,
+            preparing learners for the fast-evolving digital world and
+            modern technology careers.
+          </p>
+        </div>
+        <div class="mission__card" data-reveal style="--reveal-delay: 0.14s">
+          <p class="tag">Vision</p>
+          <h3 class="mission__h3">Technology, people, opportunity, without borders</h3>
+          <p class="mission__p">
+            A single international learning platform where practical
+            instruction in AI, data, cloud and emerging technology
+            reaches learners in any country, taught by people, verified
+            by certification, and built to open real opportunity rather
+            than issue a certificate alone.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight focus">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Focus Areas</p>
+          <h2 class="focus__h2">Future-ready technologies, taught practically</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">02</span>
+      </div>
+      <ul class="focus__grid" data-reveal style="--reveal-delay: 0.08s">
+        <li class="focus__item">
+          <span class="focus__num">01</span>
+          <h3 class="focus__label">Artificial Intelligence</h3>
+          <p class="focus__p">Build intelligent systems: machine learning, deep learning, NLP, computer vision, Generative AI and MLOps.</p>
+        </li>
+        <li class="focus__item">
+          <span class="focus__num">02</span>
+          <h3 class="focus__label">Data Science</h3>
+          <p class="focus__p">Turn data into insight and action: collect, process, analyse and visualise data to support decisions.</p>
+        </li>
+        <li class="focus__item">
+          <span class="focus__num">03</span>
+          <h3 class="focus__label">Cloud Computing</h3>
+          <p class="focus__p">Understand the infrastructure behind modern digital services: servers, storage, databases and networking delivered over the internet.</p>
+        </li>
+        <li class="focus__item">
+          <span class="focus__num">04</span>
+          <h3 class="focus__label">Quantum Computing</h3>
+          <p class="focus__p">Explore a new paradigm of computation: quantum mechanics concepts, quantum algorithms and quantum programming.</p>
+        </li>
+        <li class="focus__item">
+          <span class="focus__num">05</span>
+          <h3 class="focus__label">Edge Computing</h3>
+          <p class="focus__p">Bring intelligence closer to where data is created: edge architecture, IoT and real-time analytics.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight pillars">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Why Learn With AIIT</p>
+          <h2 class="pillars__h2">Built around the learner, not just the course</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">03</span>
+      </div>
+      <ul class="pillars__grid" data-reveal style="--reveal-delay: 0.08s">
+        <li class="pillars__item">
+          <span class="pillars__num">01</span>
+          <h3 class="pillars__label">Live, instructor-led classes</h3>
+          <p class="pillars__p">Courses are paired with live instruction, not only recorded video.</p>
+        </li>
+        <li class="pillars__item">
+          <span class="pillars__num">02</span>
+          <h3 class="pillars__label">Practice assessments and certification</h3>
+          <p class="pillars__p">Learners work through practice assessments before earning a certificate verified by AIIT.</p>
+        </li>
+        <li class="pillars__item">
+          <span class="pillars__num">03</span>
+          <h3 class="pillars__label">Clear pathway information</h3>
+          <p class="pillars__p">Every course sets out its level, duration and place in a wider learning pathway before enrolment.</p>
+        </li>
+        <li class="pillars__item">
+          <span class="pillars__num">04</span>
+          <h3 class="pillars__label">Secure, global payment options</h3>
+          <p class="pillars__p">Enrolment is paid securely through PayPal, Razorpay or Paystack, available to learners internationally.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight quote">
+    <div class="wrap quote__inner" data-reveal>
+      <blockquote class="quote__text">&ldquo;AIIT completely changed my career path.&rdquo;</blockquote>
+      <p class="quote__p">
+        Enrolled with no coding background, she went on to build
+        real-world applications within months, with mentorship that gave
+        her the confidence to pursue opportunities internationally.
+      </p>
+      <p class="quote__attr">Amina Yusuf <span>&middot; Lagos, Nigeria</span></p>
     </div>
   </section>
 
@@ -80,7 +201,7 @@ const categories = [
           <p class="eyebrow">Programme Portfolio</p>
           <h2 class="programmes__h2">Learning across the technologies shaping tomorrow</h2>
         </div>
-        <span class="kicker-num" aria-hidden="true">01</span>
+        <span class="kicker-num" aria-hidden="true">04</span>
       </div>
       <p class="programmes__lede" data-reveal style="--reveal-delay: 0.08s">
         AIIT's catalogue spans the following technology categories. Visit
@@ -105,8 +226,8 @@ const categories = [
         <BrowserMockup
           src="/images/portfolio/aiit/aiit-course-detail.webp"
           alt="An AIIT course detail page, showing course information, level, duration and certification"
-          width={1440}
-          height={1000}
+          width={1711}
+          height={949}
         />
       </div>
       <div class="detail__body" data-reveal style="--reveal-delay: 0.1s">
@@ -209,6 +330,19 @@ const categories = [
     50% { opacity: 0; }
   }
 
+  html.js [data-typewriter] {
+    visibility: hidden;
+  }
+
+  html.js [data-typewriter].is-typing {
+    visibility: visible;
+  }
+
+  .type-target .tech-cursor {
+    margin-left: 0.08em;
+    width: 0.4em;
+  }
+
   .page-hero__h1 {
     font-size: clamp(2.5rem, 5vw, 4.25rem);
     margin-top: 0.9rem;
@@ -232,7 +366,7 @@ const categories = [
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
     gap: 3.5rem;
-    align-items: center;
+    align-items: start;
   }
 
   .showcase__logo {
@@ -257,27 +391,123 @@ const categories = [
   }
 
   .showcase__media {
-    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
   }
 
-  .showcase__primary {
-    position: relative;
-    z-index: 1;
+  .mission__h2,
+  .focus__h2,
+  .pillars__h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    margin-top: 0.8rem;
+    max-width: 32rem;
   }
 
-  .showcase__secondary {
-    display: none;
+  .mission__grid {
+    margin-top: 2.75rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
   }
 
-  @media (min-width: 900px) {
-    .showcase__secondary {
-      display: block;
-      position: absolute;
-      width: 62%;
-      right: -2.5rem;
-      bottom: -3rem;
-      z-index: 2;
-    }
+  .mission__card {
+    padding: 2.5rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+
+  .mission__h3 {
+    font-size: 1.4rem;
+    margin-top: 0.9rem;
+  }
+
+  .mission__p {
+    margin-top: 0.9rem;
+  }
+
+  .focus {
+    background: var(--surface-dim);
+  }
+
+  .focus__grid,
+  .pillars__grid {
+    list-style: none;
+    margin: 2.5rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem;
+  }
+
+  .pillars__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .focus__item,
+  .pillars__item {
+    padding: 1.6rem 1.75rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--line-strong);
+    border-radius: var(--radius);
+    transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  }
+
+  .focus__item:hover,
+  .pillars__item:hover {
+    border-left-color: var(--red);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(17, 17, 17, 0.08);
+  }
+
+  .focus__num,
+  .pillars__num {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--red);
+    letter-spacing: 0.04em;
+  }
+
+  .focus__label,
+  .pillars__label {
+    font-size: 1.05rem;
+    margin-top: 0.6rem;
+  }
+
+  .focus__p,
+  .pillars__p {
+    margin-top: 0.6rem;
+    font-size: 0.92rem;
+  }
+
+  .quote__inner {
+    max-width: 38rem;
+  }
+
+  .quote__text {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    color: var(--ink);
+    line-height: 1.3;
+  }
+
+  .quote__p {
+    margin-top: 1.1rem;
+    max-width: 32rem;
+  }
+
+  .quote__attr {
+    margin-top: 1.3rem;
+    font-size: 0.85rem;
+    font-weight: 650;
+  }
+
+  .quote__attr span {
+    font-weight: 400;
+    color: var(--ink-faint);
   }
 
   .programmes {
@@ -331,7 +561,7 @@ const categories = [
 
   .programmes__label {
     font-size: 0.95rem;
-    font-weight: 600;
+    font-weight: 400;
     color: var(--ink);
   }
 
@@ -394,7 +624,9 @@ const categories = [
 
   @media (max-width: 860px) {
     .showcase__grid,
-    .detail__grid {
+    .detail__grid,
+    .mission__grid,
+    .pillars__grid {
       grid-template-columns: 1fr;
     }
     .detail__media {
@@ -408,3 +640,47 @@ const categories = [
     }
   }
 </style>
+
+<script>
+  const target = document.querySelector('[data-typewriter]');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (target) {
+    const fullText = target.textContent?.trim() ?? '';
+
+    const typeOut = () => {
+      target.textContent = '';
+      const cursor = document.createElement('span');
+      cursor.className = 'tech-cursor';
+      target.appendChild(cursor);
+      target.classList.add('is-typing');
+
+      let i = 0;
+      const speed = 38;
+      const step = () => {
+        if (i < fullText.length) {
+          cursor.insertAdjacentText('beforebegin', fullText.charAt(i));
+          i++;
+          setTimeout(step, speed);
+        }
+      };
+      setTimeout(step, 300);
+    };
+
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      target.classList.add('is-typing');
+    } else {
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            io.unobserve(entry.target);
+            typeOut();
+          });
+        },
+        { threshold: 0.3 }
+      );
+      io.observe(target);
+    }
+  }
+</script>

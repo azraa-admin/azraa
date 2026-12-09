@@ -15,7 +15,7 @@ const { src, alt, width, height, class: className = '' } = Astro.props;
     <span class="bmock__dot"></span>
     <span class="bmock__dot"></span>
   </div>
-  <div class="bmock__screen">
+  <div class="bmock__screen" style={`aspect-ratio: ${width} / ${height}`}>
     <img src={src} alt={alt} width={width} height={height} loading="lazy" />
   </div>
 </figure>
@@ -48,7 +48,6 @@ const { src, alt, width, height, class: className = '' } = Astro.props;
 
   .bmock__screen {
     overflow: hidden;
-    aspect-ratio: 1440 / 1000;
   }
 
   .bmock__screen img {
@@ -56,5 +55,26 @@ const { src, alt, width, height, class: className = '' } = Astro.props;
     height: 100%;
     object-fit: cover;
     object-position: top;
+  }
+
+  .bmock.stack-primary {
+    position: relative;
+    z-index: 1;
+  }
+
+  .bmock.stack-secondary {
+    display: none;
+  }
+
+  @media (min-width: 900px) {
+    .bmock.stack-secondary {
+      display: block;
+      position: absolute;
+      width: 56%;
+      right: -1.75rem;
+      bottom: -2.5rem;
+      z-index: 2;
+      box-shadow: 0 2rem 4rem rgba(9, 9, 9, 0.3);
+    }
   }
 </style>

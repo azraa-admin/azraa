@@ -18,8 +18,8 @@
   --dark-ink-dim: rgba(246, 244, 239, 0.72);
   --dark-line: rgba(246, 244, 239, 0.14);
 
-  --font-sans: 'Scope One', Georgia, 'Times New Roman', serif;
-  --font-heading: 'Scope One', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Slabo 13px', Georgia, 'Times New Roman', serif;
+  --font-heading: 'Bree Serif', Georgia, 'Times New Roman', serif;
 
   --header-h: 5.4rem;
   --radius: 10px;
