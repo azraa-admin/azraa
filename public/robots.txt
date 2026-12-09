@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azraa.org/sitemap-index.xml

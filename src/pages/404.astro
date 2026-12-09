@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="This page doesn't exist on AZRAA Group."
+  path="/404"
+>
+  <section class="notfound">
+    <div class="wrap">
+      <p class="eyebrow">404</p>
+      <h1 class="notfound__h1">That page doesn't exist here.</h1>
+      <p class="notfound__p">
+        Looking for a product, order or course instead? Try
+        <a href="https://azraa.store" target="_blank" rel="noopener" class="ext">azraa</a>
+        or <a href="https://aiit.network" target="_blank" rel="noopener" class="ext">AIIT</a>.
+      </p>
+      <a href="/" class="btn btn--primary">Back to AZRAA Group</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .notfound {
+    padding: 7rem 0;
+    text-align: center;
+  }
+
+  .notfound__h1 {
+    font-size: clamp(1.6rem, 3.4vw, 2.2rem);
+    margin-top: 0.8rem;
+  }
+
+  .notfound__p {
+    margin-top: 1rem;
+    color: var(--ink-dim);
+  }
+
+  .notfound__p a {
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 650;
+  }
+
+  .notfound .btn {
+    margin-top: 2rem;
+  }
+</style>

@@ -1,0 +1,410 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BrowserMockup from '../components/BrowserMockup.astro';
+
+const categories = [
+  'Artificial Intelligence & Intelligent Systems',
+  'Generative AI & Large Language Models',
+  'Data Science & Analytics',
+  'Cloud Computing & DevOps',
+  'Cybersecurity & Networking',
+  'Emerging & Advanced Computing',
+  'Blockchain & Web3',
+  'Digital Business & Marketing',
+  'Technology Management & Business',
+  'Foundation & Digital Literacy',
+];
+---
+
+<BaseLayout
+  title="Education · AIIT"
+  description="AIIT, the Azraa Institute of Information Technology, is AZRAA Group's technology-education subsidiary: an international online learning platform for emerging and future-ready digital technologies."
+  path="/education"
+>
+  <section class="page-hero page-hero--tech">
+    <div class="tech-grid" aria-hidden="true"></div>
+    <div class="tech-glow" aria-hidden="true"></div>
+    <div class="wrap">
+      <p class="eyebrow eyebrow--on-dark" data-reveal>Education &middot; AIIT<span class="tech-cursor" aria-hidden="true"></span></p>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">Technology knowledge. Practical possibilities.</h1>
+      <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
+        Through AIIT, the Azraa Institute of Information Technology,
+        AZRAA Group extends its portfolio into technology education,
+        connecting learners internationally with practical instruction in
+        emerging and future-ready digital fields.
+      </p>
+      <div class="page-hero__actions" data-reveal style="--reveal-delay: 0.24s">
+        <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--on-dark ext">Explore AIIT</a>
+        <a href="https://aiit.network/courses" target="_blank" rel="noopener" class="btn btn--ghost-on-dark ext">View Programmes</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section showcase">
+    <div class="wrap showcase__grid">
+      <div class="showcase__body" data-reveal>
+        <img src="/brand/aiit-wordmark.png" alt="AIIT" class="showcase__logo" width="140" height="28" />
+        <p class="tag">Education Division</p>
+        <h2 class="showcase__h2">An international online technology learning platform</h2>
+        <p class="showcase__p">
+          AIIT delivers courses, live instructor-led classes, practice
+          assessments and verifiable certification across a growing
+          portfolio of technology disciplines, serving learners and
+          professionals across multiple countries.
+        </p>
+        <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--primary ext">Discover AIIT</a>
+      </div>
+      <div class="showcase__media" data-reveal style="--reveal-delay: 0.1s">
+        <BrowserMockup
+          src="/images/portfolio/aiit/aiit-homepage-desktop.webp"
+          alt="The AIIT homepage, showing its hero introduction and primary navigation"
+          width={1440}
+          height={1000}
+          class="showcase__primary"
+        />
+        <BrowserMockup
+          src="/images/portfolio/aiit/aiit-course-catalogue.webp"
+          alt="The AIIT course catalogue, showing course categories and listings"
+          width={1440}
+          height={1000}
+          class="showcase__secondary"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight programmes">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Programme Portfolio</p>
+          <h2 class="programmes__h2">Learning across the technologies shaping tomorrow</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">01</span>
+      </div>
+      <p class="programmes__lede" data-reveal style="--reveal-delay: 0.08s">
+        AIIT's catalogue spans the following technology categories. Visit
+        AIIT directly for current course availability, intake dates and
+        full curriculum detail.
+      </p>
+      <ul class="programmes__grid" data-reveal style="--reveal-delay: 0.14s">
+        {categories.map((c, i) => (
+          <li class="programmes__item">
+            <span class="programmes__num">{String(i + 1).padStart(2, '0')}</span>
+            <span class="programmes__label">{c}</span>
+          </li>
+        ))}
+      </ul>
+      <a href="https://aiit.network/courses" target="_blank" rel="noopener" class="btn btn--ghost ext">Explore AIIT Programmes</a>
+    </div>
+  </section>
+
+  <section class="section detail">
+    <div class="wrap detail__grid">
+      <div class="detail__media" data-reveal>
+        <BrowserMockup
+          src="/images/portfolio/aiit/aiit-course-detail.webp"
+          alt="An AIIT course detail page, showing course information, level, duration and certification"
+          width={1440}
+          height={1000}
+        />
+      </div>
+      <div class="detail__body" data-reveal style="--reveal-delay: 0.1s">
+        <p class="tag">How Programmes Are Presented</p>
+        <h2 class="detail__h2">Clear information before enrolment</h2>
+        <p class="detail__p">
+          Each AIIT course page sets out what the course covers, its level
+          and duration, the certifying body, and current enrolment, so
+          learners can make an informed decision before signing up.
+        </p>
+        <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--ghost ext">Visit AIIT Website</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta__inner" data-reveal>
+      <p class="eyebrow eyebrow--on-dark">Education Division</p>
+      <h2 class="cta__h2">Continue to AIIT</h2>
+      <p class="cta__p">For enrolment, course detail and admissions, proceed to the official AIIT website.</p>
+      <div class="cta__actions">
+        <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--on-dark ext">Visit aiit.network</a>
+        <a href="/companies" class="btn btn--ghost-on-dark">Our Businesses</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .page-hero--tech {
+    position: relative;
+    overflow: hidden;
+    background: var(--dark-bg);
+    border-bottom: none;
+    padding: 7.5rem 0 5.5rem;
+  }
+
+  .page-hero--tech .tech-grid {
+    position: absolute;
+    inset: -1px;
+    background-image:
+      linear-gradient(var(--dark-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--dark-line) 1px, transparent 1px);
+    background-size: 64px 64px;
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 28% 15%, #000 40%, transparent 88%);
+    mask-image: radial-gradient(ellipse 85% 75% at 28% 15%, #000 40%, transparent 88%);
+    animation: tech-pan 24s linear infinite;
+  }
+
+  .page-hero--tech .tech-glow {
+    position: absolute;
+    top: -14rem;
+    right: -10rem;
+    width: 38rem;
+    height: 38rem;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(229, 9, 20, 0.32), transparent 70%);
+    filter: blur(10px);
+    animation: tech-pulse 7s ease-in-out infinite;
+  }
+
+  @keyframes tech-pan {
+    to { background-position: 64px 64px; }
+  }
+
+  @keyframes tech-pulse {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.9; transform: scale(1.08); }
+  }
+
+  .page-hero--tech .wrap {
+    position: relative;
+    z-index: 1;
+  }
+
+  .page-hero--tech .page-hero__h1 {
+    color: var(--dark-ink);
+  }
+
+  .page-hero--tech .page-hero__lede {
+    color: var(--dark-ink-dim);
+  }
+
+  .tech-cursor {
+    display: inline-block;
+    width: 0.5em;
+    height: 0.95em;
+    margin-left: 0.25em;
+    background: var(--red-bright);
+    vertical-align: text-bottom;
+    animation: tech-blink 1.1s steps(1) infinite;
+  }
+
+  @keyframes tech-blink {
+    50% { opacity: 0; }
+  }
+
+  .page-hero__h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    margin-top: 0.9rem;
+    max-width: 46rem;
+  }
+
+  .page-hero__lede {
+    margin-top: 1.1rem;
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+
+  .page-hero__actions {
+    margin-top: 1.8rem;
+    display: flex;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .showcase__grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  .showcase__logo {
+    height: 1.6rem;
+    width: auto;
+    margin-bottom: 1.2rem;
+  }
+
+  .showcase__h2 {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    margin-top: 0.8rem;
+    max-width: 32rem;
+  }
+
+  .showcase__p {
+    margin-top: 1rem;
+    max-width: 36rem;
+  }
+
+  .showcase__body .btn {
+    margin-top: 1.6rem;
+  }
+
+  .showcase__media {
+    position: relative;
+  }
+
+  .showcase__primary {
+    position: relative;
+    z-index: 1;
+  }
+
+  .showcase__secondary {
+    display: none;
+  }
+
+  @media (min-width: 900px) {
+    .showcase__secondary {
+      display: block;
+      position: absolute;
+      width: 62%;
+      right: -2.5rem;
+      bottom: -3rem;
+      z-index: 2;
+    }
+  }
+
+  .programmes {
+    background: var(--surface-dim);
+  }
+
+  .programmes__h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    margin-top: 0.8rem;
+    max-width: 32rem;
+  }
+
+  .programmes__lede {
+    margin-top: 1.1rem;
+    max-width: 36rem;
+  }
+
+  .programmes__grid {
+    list-style: none;
+    margin: 2.5rem 0 2.5rem;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .programmes__item {
+    display: flex;
+    align-items: baseline;
+    gap: 0.9rem;
+    padding: 1.1rem 1.3rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--line-strong);
+    border-radius: var(--radius);
+    transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
+  }
+
+  .programmes__item:hover {
+    border-left-color: var(--red);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(17, 17, 17, 0.08);
+  }
+
+  .programmes__num {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--red);
+    letter-spacing: 0.04em;
+  }
+
+  .programmes__label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .detail__grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  .detail__h2 {
+    font-size: clamp(1.5rem, 2.8vw, 2rem);
+    margin-top: 0.8rem;
+    max-width: 24rem;
+  }
+
+  .detail__p {
+    margin-top: 1rem;
+    max-width: 28rem;
+  }
+
+  .detail__body .btn {
+    margin-top: 1.6rem;
+  }
+
+  .cta {
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .eyebrow--on-dark {
+    color: var(--red-bright);
+  }
+
+  .cta__inner {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    text-align: center;
+    max-width: 38rem;
+    margin: 0 auto;
+  }
+
+  .cta__h2 {
+    margin-top: 0.7rem;
+    color: var(--dark-ink);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .cta__p {
+    margin-top: 0.9rem;
+  }
+
+  .cta__actions {
+    margin-top: 1.8rem;
+    display: flex;
+    gap: 0.9rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 860px) {
+    .showcase__grid,
+    .detail__grid {
+      grid-template-columns: 1fr;
+    }
+    .detail__media {
+      order: -1;
+    }
+    .programmes__grid {
+      grid-template-columns: 1fr;
+    }
+    .kicker-num {
+      display: none;
+    }
+  }
+</style>

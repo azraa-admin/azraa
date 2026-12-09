@@ -1,0 +1,249 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Our Approach"
+  description="How AZRAA Group is structured: a diversified holding company with two operating subsidiaries, azraa and AIIT, each run under its own brand, product line and site."
+  path="/approach"
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Our Approach</p>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">How the group is structured</h1>
+      <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
+        AZRAA Group is a diversified holding company with two operating
+        subsidiaries. Each is run under its own brand, product line, team
+        and site; AZRAA Group provides corporate oversight across the
+        portfolio.
+      </p>
+    </div>
+  </section>
+
+  <section class="section diagram">
+    <div class="wrap">
+      <div class="org" data-reveal>
+        <div class="org__node org__node--root">AZRAA GROUP</div>
+        <div class="org__trunk" aria-hidden="true"></div>
+        <div class="org__branch" aria-hidden="true"></div>
+        <div class="org__row">
+          <div class="org__col">
+            <div class="org__stem" aria-hidden="true"></div>
+            <div class="org__node">
+              <span class="org__label">Fashion</span>
+              azraa
+            </div>
+          </div>
+          <div class="org__col">
+            <div class="org__stem" aria-hidden="true"></div>
+            <div class="org__node">
+              <span class="org__label">Education</span>
+              AIIT
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight ops">
+    <div class="wrap ops__grid">
+      <div data-reveal>
+        <p class="tag">Operating Model</p>
+        <h2 class="ops__h2">Autonomous subsidiaries, shared oversight</h2>
+        <p class="ops__p">
+          Each operating subsidiary maintains its own brand, product range,
+          team and digital platform. AZRAA Group is the parent
+          organisation across the portfolio and the point of contact for
+          corporate and group-level matters.
+        </p>
+      </div>
+      <div data-reveal style="--reveal-delay: 0.1s">
+        <p class="tag">Group Relationship</p>
+        <h2 class="ops__h2">One group, two sectors</h2>
+        <p class="ops__p">
+          Fashion and technology education are managed as separate
+          business divisions, each with its own commercial site:
+          azraa.store for azraa, and aiit.network for AIIT.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta__inner" data-reveal>
+      <h2 class="cta__h2">See the businesses in detail</h2>
+      <div class="cta__actions">
+        <a href="/companies" class="btn btn--on-dark">Our Businesses</a>
+        <a href="/contact" class="btn btn--ghost-on-dark">Contact AZRAA Group</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .page-hero__h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    margin-top: 0.9rem;
+    max-width: 46rem;
+  }
+
+  .page-hero__lede {
+    margin-top: 1.1rem;
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+
+  .diagram {
+    background: var(--surface-dim);
+  }
+
+  .org {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem 0;
+  }
+
+  .org__node {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 1.1rem 1.8rem;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--ink);
+    min-width: 10rem;
+  }
+
+  .org__node--root {
+    font-size: 1.3rem;
+    letter-spacing: 0.04em;
+    border-color: var(--ink);
+  }
+
+  .org__label {
+    font-family: var(--font-sans);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--red);
+  }
+
+  .org__trunk {
+    width: 2px;
+    height: 2.5rem;
+    background: var(--line-strong);
+    transform-origin: top;
+  }
+
+  .org__branch {
+    width: 14rem;
+    max-width: 60vw;
+    height: 2px;
+    background: var(--line-strong);
+    transform-origin: center;
+  }
+
+  .org__row {
+    display: flex;
+    gap: 4rem;
+    margin-top: -1px;
+  }
+
+  .org__col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .org__stem {
+    width: 2px;
+    height: 2rem;
+    background: var(--line-strong);
+    transform-origin: top;
+  }
+
+  html.js [data-reveal].org .org__trunk,
+  html.js [data-reveal].org .org__stem {
+    transform: scaleY(0);
+    transition: transform 0.7s var(--ease);
+    transition-delay: calc(var(--reveal-delay, 0s) + 0.3s);
+  }
+
+  html.js [data-reveal].org .org__branch {
+    transform: scaleX(0);
+    transition: transform 0.7s var(--ease);
+    transition-delay: calc(var(--reveal-delay, 0s) + 0.5s);
+  }
+
+  html.js [data-reveal].org.is-visible .org__trunk,
+  html.js [data-reveal].org.is-visible .org__stem,
+  html.js [data-reveal].org.is-visible .org__branch {
+    transform: none;
+  }
+
+  .ops__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4.5rem;
+  }
+
+  .ops__h2 {
+    font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+    margin-top: 0.8rem;
+    max-width: 30rem;
+  }
+
+  .ops__p {
+    margin-top: 1rem;
+    max-width: 34rem;
+  }
+
+  .cta {
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .cta__inner {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    text-align: center;
+    max-width: 36rem;
+    margin: 0 auto;
+  }
+
+  .cta__h2 {
+    color: var(--dark-ink);
+    font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+  }
+
+  .cta__actions {
+    margin-top: 1.6rem;
+    display: flex;
+    gap: 0.9rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 760px) {
+    .ops__grid {
+      grid-template-columns: 1fr;
+    }
+    .org__row {
+      gap: 2rem;
+    }
+  }
+</style>

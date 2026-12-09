@@ -1,0 +1,392 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Marquee from '../components/Marquee.astro';
+---
+
+<BaseLayout
+  title="Our Businesses"
+  description="azraa, an international fashion retail and wholesale subsidiary, and AIIT, a technology-education subsidiary: the two operating businesses of AZRAA Group."
+  path="/companies"
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Our Businesses</p>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">Two operating subsidiaries. One diversified group.</h1>
+      <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
+        AZRAA Group maintains a diversified portfolio of two operating
+        subsidiaries, each managed under its own brand, product line and
+        commercial site. Direct links to each subsidiary's official platform
+        are provided below.
+      </p>
+    </div>
+  </section>
+
+  <Marquee theme="light" />
+
+  <section id="azraa" class="co co--light">
+    <div class="wrap co__grid">
+      <div class="co__media" data-reveal>
+        <img
+          src="/images/azraa-hero-screenshot.webp"
+          alt="The homepage of azraa.store, showing its retail and wholesale collection"
+          width="1400"
+          height="683"
+          loading="lazy"
+          class="co__photo"
+        />
+        <img src="/brand/azraa-mark.png" alt="" aria-hidden="true" class="co__badge" width="52" height="52" />
+      </div>
+      <div class="co__body" data-reveal style="--reveal-delay: 0.1s">
+        <div class="co__head">
+          <p class="tag">Fashion &middot; Wholesale &amp; Retail</p>
+          <span class="co__num" aria-hidden="true">01</span>
+        </div>
+        <h2 class="co__name">azraa</h2>
+        <p class="co__desc">
+          azraa is AZRAA Group's fashion subsidiary, operating as an
+          international wholesale and retail enterprise across apparel,
+          footwear and accessories, with distribution to multiple markets
+          worldwide. Every product is offered at both retail and wholesale
+          pricing; wholesale is available as a direct purchase at minimum
+          order quantity rather than by enquiry.
+        </p>
+
+        <dl class="co__facts">
+          <div>
+            <dt>Sector</dt>
+            <dd>Fashion retail &amp; wholesale</dd>
+          </div>
+          <div>
+            <dt>Business model</dt>
+            <dd>Direct-to-consumer retail and B2B wholesale, one storefront</dd>
+          </div>
+          <div>
+            <dt>Market reach</dt>
+            <dd>India, Nigeria, Ghana, Kenya, South Africa, and USD elsewhere</dd>
+          </div>
+          <div>
+            <dt>Official site</dt>
+            <dd><a href="https://azraa.store" target="_blank" rel="noopener" class="co__site-link ext">azraa.store</a></dd>
+          </div>
+        </dl>
+
+        <div class="co__ctas">
+          <a href="https://azraa.store" target="_blank" rel="noopener" class="btn btn--primary ext">
+            Visit azraa.store
+          </a>
+          <a href="/fashion" class="co__more">Full Fashion profile <span>&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aiit" class="co co--dark">
+    <div class="wrap co__grid co__grid--reverse">
+      <div class="co__body" data-reveal>
+        <div class="co__head">
+          <p class="tag tag--dark">Education &middot; Technology</p>
+          <span class="co__num co__num--dark" aria-hidden="true">02</span>
+        </div>
+        <h2 class="co__name co__name--dark">AIIT</h2>
+        <p class="co__desc co__desc--dark">
+          AIIT, the Azraa Institute of Information Technology, is AZRAA
+          Group's technology-education subsidiary. It delivers courses
+          across multiple technology domains, live instructor-led classes,
+          practice assessments and verifiable certification to learners
+          internationally.
+        </p>
+
+        <dl class="co__facts co__facts--dark">
+          <div>
+            <dt>Sector</dt>
+            <dd>Online technology education</dd>
+          </div>
+          <div>
+            <dt>Business model</dt>
+            <dd>Paid courses, live classes, certification &amp; an affiliate program</dd>
+          </div>
+          <div>
+            <dt>Platform structure</dt>
+            <dd>Separate learner, instructor and admin portals</dd>
+          </div>
+          <div>
+            <dt>Official site</dt>
+            <dd><a href="https://aiit.network" target="_blank" rel="noopener" class="co__site-link co__site-link--dark ext">aiit.network</a></dd>
+          </div>
+        </dl>
+
+        <div class="co__ctas">
+          <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--on-dark ext">
+            Visit aiit.network
+          </a>
+          <a href="/education" class="co__more co__more--dark">Full Education profile <span>&rarr;</span></a>
+        </div>
+      </div>
+      <div class="co__media" data-reveal style="--reveal-delay: 0.1s">
+        <img
+          src="/images/aiit-hero-screenshot.webp"
+          alt="The homepage of aiit.network, showing its learners and campus"
+          width="1400"
+          height="658"
+          loading="lazy"
+          class="co__photo"
+        />
+        <img src="/brand/aiit-wordmark.png" alt="" aria-hidden="true" class="co__badge co__badge--wide" width="112" height="22" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap note" data-reveal>
+      <p>
+        For product, order, course or account enquiries, please contact the
+        relevant subsidiary directly via its official site.
+        <a href="/contact">Contact AZRAA Group</a> directly only for
+        corporate or group-level matters.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .page-hero__h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    margin-top: 0.9rem;
+    max-width: 46rem;
+  }
+
+  .page-hero__lede {
+    margin-top: 1.1rem;
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+
+  .co {
+    padding: 5.5rem 0;
+  }
+
+  .co--light {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .co--dark {
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .co__grid {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+
+  .co__grid--reverse {
+    grid-template-columns: 1.15fr 1fr;
+  }
+
+  .co__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .co__num {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 1px var(--line-strong);
+  }
+
+  .co__num--dark {
+    -webkit-text-stroke: 1px var(--dark-line);
+  }
+
+  .co__media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: var(--surface-dim);
+    box-shadow: 0 1.8rem 3.6rem rgba(17, 16, 16, 0.14);
+    transition: box-shadow 0.4s var(--ease);
+  }
+
+  .co__media:hover {
+    box-shadow: 0 2.2rem 4.4rem rgba(200, 30, 30, 0.18);
+  }
+
+  .co--dark .co__media {
+    background: var(--dark-surface);
+    order: 2;
+    box-shadow: 0 1.8rem 3.6rem rgba(0, 0, 0, 0.5);
+  }
+
+  .co--dark .co__media:hover {
+    box-shadow: 0 2.2rem 4.4rem rgba(232, 53, 44, 0.22);
+  }
+
+  .co__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s var(--ease);
+  }
+
+  .co__media:hover .co__photo {
+    transform: scale(1.05);
+  }
+
+  .co__badge {
+    position: absolute;
+    left: 1.25rem;
+    bottom: 1.25rem;
+    height: 2.75rem;
+    width: auto;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 999px;
+    padding: 0.4rem;
+    box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.3);
+  }
+
+  .co__badge--wide {
+    border-radius: 6px;
+    height: 2rem;
+    padding: 0.4rem 0.7rem;
+  }
+
+  .co__name {
+    font-size: 2rem;
+    margin-top: 0.8rem;
+  }
+
+  .co__name--dark {
+    color: var(--dark-ink);
+  }
+
+  .co__desc {
+    margin-top: 1.1rem;
+    font-size: 1rem;
+    color: var(--ink-dim);
+    max-width: 32rem;
+  }
+
+  .co__desc--dark {
+    color: var(--dark-ink-dim);
+  }
+
+  .co__facts {
+    margin: 1.9rem 0 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4rem;
+  }
+
+  .co__facts div {
+    border-top: 2px solid var(--line-strong);
+    padding-top: 0.6rem;
+  }
+
+  .co__facts--dark div {
+    border-top: 2px solid var(--dark-line);
+  }
+
+  .co__facts dt {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .co__facts--dark dt {
+    color: var(--dark-ink-dim);
+  }
+
+  .co__facts dd {
+    margin: 0.3rem 0 0;
+    font-size: 0.92rem;
+    color: var(--ink);
+  }
+
+  .co__facts--dark dd {
+    color: var(--dark-ink);
+  }
+
+  .co__site-link {
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 650;
+  }
+
+  .co__site-link--dark {
+    color: var(--red-bright);
+  }
+
+  .co__ctas {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .co__more {
+    font-size: 0.85rem;
+    font-weight: 650;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .co__more--dark {
+    color: var(--dark-ink);
+  }
+
+  .co__more span {
+    display: inline-block;
+    transition: transform 0.25s var(--ease);
+  }
+
+  .co__more:hover {
+    color: var(--red);
+  }
+
+  .co__more:hover span {
+    transform: translateX(4px);
+  }
+
+  .tag--dark {
+    color: var(--dark-ink-dim);
+    border-color: var(--dark-line);
+  }
+
+  .note {
+    max-width: 40rem;
+    font-size: 0.92rem;
+    color: var(--ink-faint);
+  }
+
+  .note a {
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  @media (max-width: 860px) {
+    .co__grid,
+    .co__grid--reverse {
+      grid-template-columns: 1fr;
+    }
+    .co--dark .co__media {
+      order: 0;
+    }
+    .co__num {
+      display: none;
+    }
+  }
+</style>

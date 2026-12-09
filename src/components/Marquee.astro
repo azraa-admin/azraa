@@ -1,0 +1,98 @@
+---
+interface Props {
+  theme?: 'light' | 'dark';
+}
+const { theme = 'light' } = Astro.props;
+
+const items = [
+  { name: 'azraa', detail: 'Fashion Retail &amp; Wholesale', href: 'https://azraa.store' },
+  { name: 'AIIT', detail: 'Technology Education', href: 'https://aiit.network' },
+];
+---
+
+<div class:list={['marquee', `marquee--${theme}`]} aria-hidden="true">
+  <div class="marquee__track">
+    {Array.from({ length: 4 }).map(() =>
+      items.map((item) => (
+        <span class="marquee__item">
+          <span class="marquee__name">{item.name}</span>
+          <span class="marquee__detail" set:html={item.detail} />
+          <span class="marquee__dot">&bull;</span>
+        </span>
+      ))
+    )}
+  </div>
+</div>
+
+<style>
+  .marquee {
+    overflow: hidden;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--surface-dim);
+    padding: 1.1rem 0;
+  }
+
+  .marquee--dark {
+    background: var(--dark-surface);
+    border-color: var(--dark-line);
+  }
+
+  .marquee__track {
+    display: flex;
+    width: max-content;
+    animation: marqueeScroll 36s linear infinite;
+  }
+
+  .marquee__item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding-right: 2.5rem;
+    white-space: nowrap;
+  }
+
+  .marquee__name {
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+
+  .marquee--dark .marquee__name {
+    color: var(--dark-ink);
+  }
+
+  .marquee__detail {
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .marquee--dark .marquee__detail {
+    color: var(--dark-ink-dim);
+  }
+
+  .marquee__dot {
+    color: var(--red);
+    font-size: 1.1rem;
+    margin-left: 0.6rem;
+  }
+
+  @keyframes marqueeScroll {
+    from {
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .marquee__track {
+      animation: none;
+    }
+  }
+</style>

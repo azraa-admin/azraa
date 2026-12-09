@@ -1,0 +1,394 @@
+---
+const nav = [
+  { href: '/', label: 'Home' },
+  {
+    href: '/companies',
+    label: 'Our Businesses',
+    children: [
+      { href: '/fashion', label: 'Fashion' },
+      { href: '/education', label: 'Education · AIIT' },
+    ],
+  },
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
+];
+const path = Astro.url.pathname;
+const inSection = (href: string) => path === href || path.startsWith(href + '/');
+---
+
+<header class="hdr">
+  <div class="wrap hdr__bar">
+    <a href="/" class="hdr__logo" aria-label="AZRAA Group home">
+      <img src="/brand/azraa-group-wordmark.png" alt="AZRAA Group" width="156" height="41" />
+    </a>
+
+    <nav class="hdr__nav" aria-label="Primary">
+      {nav.map((item) =>
+        item.children ? (
+          <div class="hdr__drop">
+            <a href={item.href} class="hdr__link" aria-current={inSection(item.href) ? 'page' : undefined} aria-haspopup="true">
+              {item.label}
+              <svg class="hdr__caret" width="9" height="6" viewBox="0 0 9 6" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" stroke-width="1.4" fill="none" /></svg>
+            </a>
+            <div class="hdr__drop-panel">
+              {item.children.map((child) => (
+                <a href={child.href} class="hdr__drop-link" aria-current={path === child.href ? 'page' : undefined}>
+                  {child.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <a href={item.href} class="hdr__link" aria-current={path === item.href ? 'page' : undefined}>
+            {item.label}
+          </a>
+        )
+      )}
+    </nav>
+
+    <a href="/contact" class="hdr__cta">Get in Touch <span>&rarr;</span></a>
+
+    <button
+      id="navToggle"
+      class="hdr__toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mobileNav"
+    >
+      <span class="visually-hidden">Toggle menu</span>
+      <span class="hdr__toggle-bar"></span>
+      <span class="hdr__toggle-bar"></span>
+    </button>
+  </div>
+
+  <nav id="mobileNav" class="hdr__mobile" aria-label="Primary (mobile)" hidden>
+    <div class="wrap hdr__mobile-inner">
+      {nav.map((item) =>
+        item.children ? (
+          <div class="hdr__mobile-group">
+            <button type="button" class="hdr__mobile-link hdr__mobile-parent" aria-expanded="false">
+              {item.label}
+              <svg width="10" height="7" viewBox="0 0 9 6" aria-hidden="true"><path d="M1 1l3.5 3.5L8 1" stroke="currentColor" stroke-width="1.4" fill="none" /></svg>
+            </button>
+            <div class="hdr__mobile-sub" hidden>
+              {item.children.map((child) => (
+                <a href={child.href} class="hdr__mobile-sublink" aria-current={path === child.href ? 'page' : undefined}>
+                  {child.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <a href={item.href} class="hdr__mobile-link" aria-current={path === item.href ? 'page' : undefined}>
+            {item.label}
+          </a>
+        )
+      )}
+    </div>
+  </nav>
+</header>
+
+<style>
+  .hdr {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(246, 244, 239, 0.92);
+    backdrop-filter: saturate(140%) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hdr__bar {
+    height: var(--header-h);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .hdr__logo img {
+    height: 1.95rem;
+    width: auto;
+  }
+
+  .hdr__nav {
+    display: flex;
+    align-items: center;
+    gap: 2.1rem;
+    margin-left: auto;
+  }
+
+  .hdr__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+    position: relative;
+    padding: 0.3rem 0;
+  }
+
+  .hdr__link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -2px;
+    height: 2px;
+    background: var(--red);
+    transition: right 0.25s var(--ease);
+  }
+
+  .hdr__link:hover {
+    color: var(--ink);
+  }
+
+  .hdr__link:hover::after,
+  .hdr__link[aria-current='page']::after {
+    right: 0;
+  }
+
+  .hdr__link[aria-current='page'] {
+    color: var(--ink);
+  }
+
+  .hdr__caret {
+    color: var(--ink-faint);
+    transition: transform 0.2s var(--ease);
+  }
+
+  .hdr__drop {
+    position: relative;
+  }
+
+  .hdr__drop-panel {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, 6px);
+    min-width: 11rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: 0 1.2rem 2.4rem rgba(17, 17, 17, 0.12);
+    padding: 0.5rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s var(--ease), transform 0.2s var(--ease), visibility 0.2s;
+  }
+
+  .hdr__drop:hover .hdr__drop-panel,
+  .hdr__drop:focus-within .hdr__drop-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 2px);
+  }
+
+  .hdr__drop:hover .hdr__caret,
+  .hdr__drop:focus-within .hdr__caret {
+    transform: rotate(180deg);
+  }
+
+  .hdr__drop-link {
+    display: block;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--ink-dim);
+    border-radius: var(--radius);
+  }
+
+  .hdr__drop-link:hover {
+    background: var(--surface-dim);
+    color: var(--ink);
+  }
+
+  .hdr__drop-link[aria-current='page'] {
+    color: var(--red);
+  }
+
+  .hdr__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    padding: 0.6em 1.3em;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    color: #ffffff;
+    background: var(--red);
+    border-radius: var(--radius);
+    transition: background 0.25s var(--ease), transform 0.25s var(--ease);
+  }
+
+  .hdr__cta span {
+    display: inline-block;
+    transition: transform 0.25s var(--ease);
+  }
+
+  .hdr__cta:hover {
+    background: var(--red-dim);
+  }
+
+  .hdr__cta:hover span {
+    transform: translateX(3px);
+  }
+
+  .hdr__toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+
+  .hdr__toggle-bar {
+    width: 1.1rem;
+    height: 2px;
+    background: var(--ink);
+    margin: 0 auto;
+    transition: transform 0.2s var(--ease), opacity 0.2s var(--ease);
+  }
+
+  .hdr__toggle[aria-expanded='true'] .hdr__toggle-bar:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+  }
+
+  .hdr__toggle[aria-expanded='true'] .hdr__toggle-bar:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+  }
+
+  .hdr__mobile {
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+  }
+
+  .hdr__mobile-inner {
+    display: flex;
+    flex-direction: column;
+    padding-block: 0.5rem 1rem;
+  }
+
+  .hdr__mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.85rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+    color: var(--ink-dim);
+    background: none;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--font-sans);
+    cursor: pointer;
+  }
+
+  .hdr__mobile-link[aria-current='page'] {
+    color: var(--red);
+  }
+
+  .hdr__mobile-parent svg {
+    color: var(--ink-faint);
+    transition: transform 0.2s var(--ease);
+  }
+
+  .hdr__mobile-parent[aria-expanded='true'] svg {
+    transform: rotate(180deg);
+  }
+
+  .hdr__mobile-sub {
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 0.5rem 1.1rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .hdr__mobile-sublink {
+    padding: 0.65rem 0;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--ink-faint);
+  }
+
+  .hdr__mobile-sublink[aria-current='page'] {
+    color: var(--red);
+  }
+
+  @media (max-width: 760px) {
+    .hdr__nav,
+    .hdr__cta {
+      display: none;
+    }
+    .hdr__toggle {
+      display: flex;
+    }
+  }
+</style>
+
+<script>
+  const toggle = document.getElementById('navToggle');
+  const mobileNav = document.getElementById('mobileNav');
+
+  const closeMobile = () => {
+    toggle?.setAttribute('aria-expanded', 'false');
+    mobileNav?.setAttribute('hidden', '');
+    document.body.style.overflow = '';
+  };
+
+  toggle?.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    if (expanded) {
+      closeMobile();
+    } else {
+      toggle.setAttribute('aria-expanded', 'true');
+      mobileNav?.removeAttribute('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+  });
+
+  mobileNav?.addEventListener('click', (e) => {
+    const target = e.target as HTMLElement;
+    if (target.tagName === 'A') {
+      closeMobile();
+    }
+  });
+
+  document.querySelectorAll('.hdr__mobile-parent').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      const sub = btn.nextElementSibling;
+      if (expanded) {
+        sub?.setAttribute('hidden', '');
+      } else {
+        sub?.removeAttribute('hidden');
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (mobileNav && !mobileNav.hidden) {
+      closeMobile();
+      (toggle as HTMLElement)?.focus();
+    }
+    if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.hdr__drop')) {
+      document.activeElement.blur();
+    }
+  });
+</script>

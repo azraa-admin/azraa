@@ -1,0 +1,517 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Marquee from '../components/Marquee.astro';
+---
+
+<BaseLayout
+  title="AZRAA Group"
+  description="AZRAA Group is a diversified holding company with operating subsidiaries in international fashion retail and technology education: azraa and AIIT."
+  path="/"
+>
+  <section class="hero" id="hero">
+    <div class="hero__media" aria-hidden="true">
+      <img
+        src="/images/hero-office.webp"
+        alt=""
+        width="1774"
+        height="887"
+        fetchpriority="high"
+        loading="eager"
+        class="hero__img"
+        data-reveal
+        style="--reveal-delay: 0.15s"
+      />
+    </div>
+
+    <div class="hero__content">
+      <p class="eyebrow" data-reveal>AZRAA GROUP</p>
+      <h1 class="hero__h1" data-reveal style="--reveal-delay: 0.1s">
+        Fashion. Education.<br />
+        A <em>broader vision.</em>
+      </h1>
+      <p class="hero__lede" data-reveal style="--reveal-delay: 0.22s">
+        AZRAA Group brings together two distinct business interests:
+        Fashion and Education. Through its Fashion division and AIIT, the
+        Azraa Institute of Information Technology, the Group brings
+        creative expression and technology education together under one
+        corporate identity.
+      </p>
+      <div class="hero__actions" data-reveal style="--reveal-delay: 0.32s">
+        <a href="/companies" class="btn btn--accent">Explore Our Businesses <span>&rarr;</span></a>
+        <a href="/about" class="btn btn--ghost-on-dark">About AZRAA</a>
+      </div>
+      <div class="hero__index" data-reveal style="--reveal-delay: 0.42s">
+        <span class="hero__index-item"><b>01</b> Fashion</span>
+        <span class="hero__index-rule" aria-hidden="true"></span>
+        <span class="hero__index-item"><b>02</b> Education &middot; AIIT</span>
+      </div>
+    </div>
+
+    <a href="#companies" class="hero__cue" aria-label="Scroll to our businesses">
+      <span class="hero__cue-chevron" aria-hidden="true"></span>
+      Scroll
+    </a>
+  </section>
+
+  <Marquee theme="dark" />
+
+  <section class="section companies" id="companies">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Group Portfolio</p>
+          <h2 class="companies__h2">Two operating subsidiaries, one diversified group.</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">01</span>
+      </div>
+
+      <div class="companies__grid">
+        <article class="co-card" data-reveal>
+          <div class="co-card__media">
+            <img
+              src="/images/azraa-hero-screenshot.webp"
+              alt="The homepage of azraa.store, showing its retail and wholesale collection"
+              width="1400"
+              height="683"
+              loading="lazy"
+            />
+            <img src="/brand/azraa-mark.png" alt="" aria-hidden="true" class="co-card__badge" width="48" height="48" />
+          </div>
+          <div class="co-card__body">
+            <p class="tag">Fashion &middot; Wholesale &amp; Retail</p>
+            <h3 class="co-card__name">azraa</h3>
+            <p class="co-card__desc">
+              AZRAA Group's fashion subsidiary: an international wholesale
+              and retail enterprise supplying apparel, footwear and
+              accessories, with distribution to multiple markets worldwide.
+            </p>
+            <div class="co-card__links">
+              <a href="https://azraa.store" target="_blank" rel="noopener" class="btn btn--ghost ext">
+                Visit azraa.store
+              </a>
+              <a href="/companies#azraa" class="co-card__more">Learn more <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="co-card" data-reveal style="--reveal-delay: 0.12s">
+          <div class="co-card__media">
+            <img
+              src="/images/aiit-hero-screenshot.webp"
+              alt="The homepage of aiit.network, showing its learners and campus"
+              width="1400"
+              height="658"
+              loading="lazy"
+            />
+            <img src="/brand/aiit-wordmark.png" alt="" aria-hidden="true" class="co-card__badge co-card__badge--wide" width="104" height="20" />
+          </div>
+          <div class="co-card__body">
+            <p class="tag">Education &middot; Technology</p>
+            <h3 class="co-card__name">AIIT</h3>
+            <p class="co-card__desc">
+              Azraa Institute of Information Technology, AZRAA Group's
+              technology-education subsidiary, delivering online courses,
+              live instruction and verifiable certification internationally.
+            </p>
+            <div class="co-card__links">
+              <a href="https://aiit.network" target="_blank" rel="noopener" class="btn btn--ghost ext">
+                Visit aiit.network
+              </a>
+              <a href="/companies#aiit" class="co-card__more">Learn more <span>&rarr;</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta__bg" aria-hidden="true"></div>
+    <div class="wrap cta__inner" data-reveal>
+      <p class="eyebrow eyebrow--on-dark">Corporate Enquiries</p>
+      <h2 class="cta__h2">Reaching AZRAA Group</h2>
+      <p class="cta__p">
+        Product-, order- or course-specific matters are resolved fastest by
+        the relevant operating subsidiary. For corporate or group-level
+        matters, AZRAA Group is available directly.
+      </p>
+      <div class="cta__actions">
+        <a href="/contact" class="btn btn--on-dark">Contact AZRAA Group</a>
+        <a href="/companies" class="btn btn--ghost-on-dark">View Our Companies</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    position: relative;
+    min-height: 47rem;
+    display: flex;
+    align-items: flex-start;
+    background: var(--dark-bg);
+    overflow: hidden;
+  }
+
+  .hero__media {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 48%;
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    padding: 7.5rem var(--gutter) 4.5rem;
+  }
+
+  .hero .eyebrow {
+    color: var(--red-bright);
+  }
+
+  .hero__h1 {
+    margin-top: 1.2rem;
+    max-width: 44rem;
+    color: var(--dark-ink);
+    font-family: Georgia, 'Iowan Old Style', 'Noto Serif', 'Times New Roman', serif;
+    font-weight: 400;
+    font-size: clamp(2.5rem, 4.2vw, 4.875rem);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+
+  .hero__h1 em {
+    font-style: italic;
+    color: var(--red-bright);
+  }
+
+  .hero__lede {
+    margin-top: 1.75rem;
+    max-width: 38.75rem;
+    color: var(--dark-ink-dim);
+    font-family: 'Manrope', var(--font-sans);
+    font-size: clamp(1.0625rem, 1vw, 1.125rem);
+    line-height: 1.55;
+  }
+
+  .hero__actions {
+    margin-top: 2.4rem;
+    display: flex;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .hero__actions .btn span {
+    display: inline-block;
+    transition: transform 0.25s var(--ease);
+  }
+
+  .hero__actions .btn:hover span {
+    transform: translateX(3px);
+  }
+
+  .hero__index {
+    margin-top: 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--dark-ink-dim);
+    font-size: 0.76rem;
+    font-weight: 650;
+    letter-spacing: 0.05em;
+  }
+
+  .hero__index-item b {
+    color: var(--red-bright);
+    margin-right: 0.4em;
+    font-weight: 700;
+  }
+
+  .hero__index-rule {
+    width: 2.2rem;
+    height: 1px;
+    background: var(--dark-line);
+  }
+
+  html.js [data-reveal].hero__img {
+    opacity: 0;
+    transform: scale(1.04);
+    transition: opacity 1.1s var(--ease), transform 1.2s var(--ease);
+    transition-delay: var(--reveal-delay, 0s);
+  }
+
+  html.js [data-reveal].hero__img.is-visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .hero__cue {
+    position: absolute;
+    left: 50%;
+    bottom: 1.5rem;
+    transform: translateX(-50%);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--dark-ink-dim);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+
+  .hero__cue-chevron {
+    width: 8px;
+    height: 8px;
+    border-right: 1px solid currentColor;
+    border-bottom: 1px solid currentColor;
+    transform: rotate(45deg);
+    animation: cueBounce 1.8s ease-in-out infinite;
+  }
+
+  @keyframes cueBounce {
+    0%, 100% {
+      transform: rotate(45deg) translate(0, 0);
+    }
+    50% {
+      transform: rotate(45deg) translate(3px, 3px);
+    }
+  }
+
+  .hero__cue:hover {
+    color: var(--dark-ink);
+  }
+
+  @media (max-width: 980px) {
+    .hero {
+      flex-direction: column;
+      align-items: stretch;
+      min-height: 0;
+    }
+
+    .hero__media {
+      position: static;
+      order: 2;
+      aspect-ratio: 3 / 2;
+    }
+
+    .hero__img {
+      object-position: center 55%;
+    }
+
+    .hero__content {
+      order: 1;
+      padding: 6.5rem 1.5rem 3rem;
+    }
+
+    .hero__cue {
+      display: none;
+    }
+  }
+
+  @media (max-width: 540px) {
+    .hero__content {
+      padding-top: 5.5rem;
+    }
+
+    .hero__index {
+      flex-wrap: wrap;
+    }
+  }
+
+  .kicker-row {
+    align-items: flex-start;
+  }
+
+  .companies__h2 {
+    font-size: clamp(2rem, 3.6vw, 3.25rem);
+    margin-top: 0.9rem;
+    max-width: 42rem;
+  }
+
+  .companies__grid {
+    margin-top: 3.5rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .co-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow 0.3s var(--ease), transform 0.3s var(--ease), border-color 0.3s var(--ease);
+  }
+
+  .co-card:hover {
+    box-shadow: 0 1.4rem 2.8rem rgba(17, 16, 16, 0.1);
+    transform: translateY(-3px);
+    border-color: var(--red);
+  }
+
+  .co-card__media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--surface-dim);
+  }
+
+  .co-card__media img:first-child {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s var(--ease);
+  }
+
+  .co-card:hover .co-card__media img:first-child {
+    transform: scale(1.06);
+  }
+
+  .co-card__badge {
+    position: absolute;
+    left: 1.1rem;
+    bottom: 1.1rem;
+    height: 2.4rem;
+    width: auto;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 999px;
+    padding: 0.3rem;
+  }
+
+  .co-card__badge--wide {
+    border-radius: 6px;
+    padding: 0.35rem 0.6rem;
+    height: 1.8rem;
+  }
+
+  .co-card__body {
+    padding: 2.75rem 2.75rem 3rem;
+  }
+
+  .co-card__name {
+    font-size: 2.25rem;
+    margin-top: 1rem;
+  }
+
+  .co-card__desc {
+    margin-top: 0.9rem;
+    color: var(--ink-dim);
+  }
+
+  .co-card__links {
+    margin-top: 1.6rem;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+  }
+
+  .co-card__more {
+    font-size: 0.85rem;
+    font-weight: 650;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .co-card__more span {
+    display: inline-block;
+    transition: transform 0.25s var(--ease);
+  }
+
+  .co-card__more:hover {
+    color: var(--red);
+  }
+
+  .co-card__more:hover span {
+    transform: translateX(4px);
+  }
+
+  .cta {
+    position: relative;
+    overflow: hidden;
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .cta__bg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(60rem 22rem at 20% 0%, rgba(200, 30, 30, 0.22), transparent 60%),
+      radial-gradient(40rem 20rem at 85% 100%, rgba(200, 30, 30, 0.14), transparent 65%);
+    animation: ctaDrift 14s ease-in-out infinite alternate;
+  }
+
+  @keyframes ctaDrift {
+    from {
+      opacity: 0.7;
+      transform: translate3d(0, 0, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(1.5%, -1.5%, 0);
+    }
+  }
+
+  .eyebrow--on-dark {
+    color: var(--red-bright);
+  }
+
+  .cta__inner {
+    position: relative;
+    z-index: 1;
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+    text-align: center;
+    max-width: 38rem;
+    margin: 0 auto;
+  }
+
+  .cta__h2 {
+    margin-top: 0.7rem;
+    color: var(--dark-ink);
+    font-size: clamp(1.5rem, 3vw, 2.1rem);
+  }
+
+  .cta__p {
+    margin-top: 0.9rem;
+    color: var(--dark-ink-dim);
+  }
+
+  .cta__actions {
+    margin-top: 1.8rem;
+    display: flex;
+    gap: 0.9rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 760px) {
+    .companies__grid {
+      grid-template-columns: 1fr;
+    }
+    .kicker-num {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero__cue-chevron {
+      animation: none;
+    }
+    .cta__bg {
+      animation: none;
+    }
+  }
+</style>

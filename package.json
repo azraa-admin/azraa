@@ -1,0 +1,16 @@
+{
+  "name": "azraa-group",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Azraa Group: holding company site for azraa.org. Static, frontend-only, introducing the group and linking out to its operating companies, Azraa (azraa.store) and AIIT (aiit.network).",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "@astrojs/sitemap": "^3.7.7"
+  }
+}

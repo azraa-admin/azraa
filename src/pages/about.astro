@@ -1,0 +1,245 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="About"
+  description="AZRAA Group is a diversified holding company with operating subsidiaries in international fashion retail and technology education: azraa and AIIT."
+  path="/about"
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>About the Group</p>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">A diversified group across fashion and technology education.</h1>
+      <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
+        AZRAA Group is a diversified holding company whose operating
+        subsidiaries, azraa and AIIT, serve customers and learners across
+        multiple international markets in the fashion and
+        technology-education sectors respectively.
+      </p>
+
+      <div class="stat-row" data-reveal style="--reveal-delay: 0.26s">
+        <div class="stat">
+          <span class="stat__n" data-count-to="2">0</span>
+          <span class="stat__l">Operating Subsidiaries</span>
+        </div>
+        <div class="stat">
+          <span class="stat__n"><span class="stat__accent">2</span></span>
+          <span class="stat__l">Core Industries</span>
+        </div>
+        <div class="stat">
+          <span class="stat__n">Global</span>
+          <span class="stat__l">Market Reach</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="kicker-row" data-reveal>
+        <div>
+          <p class="eyebrow">Business Verticals</p>
+          <h2 class="wwd__title">Our operating subsidiaries</h2>
+        </div>
+        <span class="kicker-num" aria-hidden="true">01</span>
+      </div>
+
+      <div class="what-we-do">
+        <div class="wwd" data-reveal style="--reveal-delay: 0.06s">
+          <p class="tag">Fashion &middot; Wholesale &amp; Retail</p>
+          <h3 class="wwd__h2">azraa</h3>
+          <p class="wwd__p">
+            Apparel, footwear and accessories, supplied internationally at
+            both retail and wholesale pricing, with distribution across
+            multiple countries and currencies.
+          </p>
+          <a href="https://azraa.store" target="_blank" rel="noopener" class="wwd__link ext">azraa.store</a>
+        </div>
+        <div class="wwd" data-reveal style="--reveal-delay: 0.14s">
+          <p class="tag">Education &middot; Technology</p>
+          <h3 class="wwd__h2">AIIT</h3>
+          <p class="wwd__p">
+            Online technology courses, live instructor-led classes, practice
+            assessments and verifiable certification, delivered to learners
+            internationally.
+          </p>
+          <a href="https://aiit.network" target="_blank" rel="noopener" class="wwd__link ext">aiit.network</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap prose" data-reveal>
+      <h2>Corporate leadership &amp; registration</h2>
+      <p class="tbd">
+        Corporate leadership and statutory registration details are being
+        finalised and will be published here in due course. For all other
+        enquiries concerning the Group, please proceed to
+        <a href="/contact">Contact</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta__inner" data-reveal>
+      <h2 class="cta__h2">Explore our operating subsidiaries</h2>
+      <div class="cta__actions">
+        <a href="/companies" class="btn btn--on-dark">Our Companies</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .page-hero__h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    margin-top: 0.9rem;
+    max-width: 46rem;
+  }
+
+  .page-hero__lede {
+    margin-top: 1.1rem;
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+
+  .stat-row {
+    margin-top: 2.75rem;
+    max-width: 38rem;
+  }
+
+  .wwd__title {
+    font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+    margin-top: 0.8rem;
+    max-width: 38rem;
+  }
+
+  .what-we-do {
+    margin-top: 3.25rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .wwd {
+    padding: 3rem 2.75rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    transition: border-color 0.3s var(--ease), transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+  }
+
+  .wwd:hover {
+    border-color: var(--red);
+    transform: translateY(-3px);
+    box-shadow: 0 1.2rem 2.4rem rgba(17, 16, 16, 0.08);
+  }
+
+  .wwd__h2 {
+    font-size: 2.1rem;
+    margin-top: 1rem;
+  }
+
+  .wwd__p {
+    margin-top: 0.9rem;
+    color: var(--ink-dim);
+  }
+
+  .wwd__link {
+    display: inline-block;
+    margin-top: 1.3rem;
+    color: var(--red);
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  .prose {
+    max-width: 42rem;
+  }
+
+  .prose h2 {
+    font-size: 1.3rem;
+  }
+
+  .tbd {
+    margin-top: 0.9rem;
+    font-style: italic;
+    color: var(--ink-faint);
+  }
+
+  .tbd a {
+    color: var(--red);
+    text-decoration: none;
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  .cta {
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .cta__inner {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+    text-align: center;
+  }
+
+  .cta__h2 {
+    color: var(--dark-ink);
+    font-size: clamp(1.4rem, 2.8vw, 1.8rem);
+  }
+
+  .cta__actions {
+    margin-top: 1.6rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  @media (max-width: 760px) {
+    .what-we-do {
+      grid-template-columns: 1fr;
+    }
+    .kicker-num {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  const counters = document.querySelectorAll('[data-count-to]');
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  counters.forEach((el) => {
+    const target = Number(el.getAttribute('data-count-to'));
+    if (prefersReduced || !('IntersectionObserver' in window)) {
+      el.textContent = String(target);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          io.unobserve(entry.target);
+          const duration = 700;
+          const start = performance.now();
+          const step = (now: number) => {
+            const p = Math.min((now - start) / duration, 1);
+            el.textContent = String(Math.round(p * target));
+            if (p < 1) requestAnimationFrame(step);
+          };
+          requestAnimationFrame(step);
+        });
+      },
+      { threshold: 0.4 }
+    );
+    io.observe(el);
+  });
+</script>

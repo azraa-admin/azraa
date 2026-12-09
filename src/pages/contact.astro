@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Contact"
+  description="Get in touch with AZRAA Group, or go straight to azraa or AIIT for order, course and account questions."
+  path="/contact"
+>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Contact</p>
+      <h1 class="page-hero__h1" data-reveal style="--reveal-delay: 0.08s">Go to the right place first.</h1>
+      <p class="page-hero__lede" data-reveal style="--reveal-delay: 0.16s">
+        Order, product, course and account questions are answered fastest by
+        the company itself. Group-level questions (partnerships, press,
+        careers, anything about AZRAA Group as a whole) come to us directly.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap channels">
+      <div class="channel" data-reveal>
+        <p class="tag">AZRAA Group</p>
+        <h2 class="channel__h2">General &amp; group enquiries</h2>
+        <p class="channel__desc">
+          Partnerships, press and anything concerning the group itself.
+        </p>
+        <a href="mailto:hello@azraa.org" class="channel__email">hello@azraa.org</a>
+        <p class="channel__note">Placeholder mailbox, to be confirmed.</p>
+      </div>
+
+      <div class="channel" data-reveal style="--reveal-delay: 0.08s">
+        <p class="tag">azraa</p>
+        <h2 class="channel__h2">Retail &amp; wholesale</h2>
+        <p class="channel__desc">
+          Orders, products, pricing, wholesale accounts and shipping.
+        </p>
+        <a href="https://azraa.store/contact" target="_blank" rel="noopener" class="btn btn--ghost ext">
+          Contact azraa
+        </a>
+      </div>
+
+      <div class="channel" data-reveal style="--reveal-delay: 0.16s">
+        <p class="tag">AIIT</p>
+        <h2 class="channel__h2">Courses &amp; admissions</h2>
+        <p class="channel__desc">
+          Courses, enrolment, certification, live classes and the learner
+          portal.
+        </p>
+        <a href="https://aiit.network/contact" target="_blank" rel="noopener" class="btn btn--ghost ext">
+          Contact AIIT
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-hero {
+    padding: 4.5rem 0 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .page-hero__h1 {
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    margin-top: 0.9rem;
+    max-width: 46rem;
+  }
+
+  .page-hero__lede {
+    margin-top: 1.1rem;
+    max-width: 40rem;
+    font-size: 1.05rem;
+  }
+
+  .channels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .channel {
+    padding: 2.1rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .channel__h2 {
+    font-size: 1.15rem;
+    margin-top: 0.8rem;
+  }
+
+  .channel__desc {
+    margin-top: 0.7rem;
+    font-size: 0.9rem;
+    color: var(--ink-dim);
+  }
+
+  .channel__email {
+    margin-top: 1.3rem;
+    font-size: 1rem;
+    font-weight: 650;
+    color: var(--red);
+    text-decoration: none;
+  }
+
+  .channel__note {
+    margin-top: 0.4rem;
+    font-size: 0.76rem;
+    font-style: italic;
+    color: var(--ink-faint);
+  }
+
+  .channel .btn {
+    margin-top: 1.3rem;
+  }
+
+  @media (max-width: 860px) {
+    .channels {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

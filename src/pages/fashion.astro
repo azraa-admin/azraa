@@ -1,0 +1,321 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Fashion · azraa"
+  description="azraa is AZRAA Group's fashion subsidiary: an international wholesale and retail house for clothing, footwear and accessories, trading as azraa.store."
+  path="/fashion"
+>
+  <section class="f-hero">
+    <img
+      src="/images/fashion/fashion-editorial-hero.webp"
+      alt="A styled rack of azraa apparel alongside bags and footwear, from the azraa.store homepage"
+      width="1600"
+      height="820"
+      class="f-hero__img"
+      fetchpriority="high"
+    />
+    <div class="f-hero__scrim"></div>
+    <div class="wrap f-hero__inner">
+      <p class="eyebrow eyebrow--on-dark" data-reveal>Fashion Division &middot; azraa</p>
+      <h1 class="f-hero__h1" data-reveal style="--reveal-delay: 0.1s">Style is more than appearance.</h1>
+      <p class="f-hero__lede" data-reveal style="--reveal-delay: 0.18s">
+        azraa is AZRAA Group's fashion subsidiary: an international
+        wholesale and retail house for clothing, footwear and accessories.
+      </p>
+      <div class="f-hero__actions" data-reveal style="--reveal-delay: 0.26s">
+        <a href="https://azraa.store" target="_blank" rel="noopener" class="btn btn--on-dark ext">Shop azraa.store</a>
+        <a href="/contact" class="btn btn--ghost-on-dark">Contact AZRAA Group</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section intro">
+    <div class="wrap intro__grid">
+      <div class="intro__body" data-reveal>
+        <p class="tag">Introduction</p>
+        <h2 class="intro__h2">Apparel, footwear and accessories, at retail and wholesale scale</h2>
+        <p class="intro__p">
+          azraa supplies clothing, footwear and accessories to individual
+          customers buying at retail, and to retailers and distributors
+          buying by volume, on the same catalogue. The business ships
+          worldwide and trades under its own brand at azraa.store.
+        </p>
+        <a href="https://azraa.store" target="_blank" rel="noopener" class="intro__link ext">Visit azraa.store</a>
+      </div>
+      <div class="intro__facts" data-reveal style="--reveal-delay: 0.1s">
+        <div>
+          <dt>Sector</dt>
+          <dd>Fashion retail &amp; wholesale</dd>
+        </div>
+        <div>
+          <dt>Business model</dt>
+          <dd>Direct-to-consumer retail and B2B wholesale, one storefront</dd>
+        </div>
+        <div>
+          <dt>Market reach</dt>
+          <dd>India, Nigeria, Ghana, Kenya, South Africa, and USD elsewhere</dd>
+        </div>
+        <div>
+          <dt>Official site</dt>
+          <dd><a href="https://azraa.store" target="_blank" rel="noopener" class="ext">azraa.store</a></dd>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight campaign">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>From The Collection</p>
+      <h2 class="campaign__h2" data-reveal style="--reveal-delay: 0.06s">Material and composition</h2>
+      <div class="campaign__grid">
+        <figure class="campaign__figure campaign__figure--tall" data-reveal style="--reveal-delay: 0.1s">
+          <img
+            src="/images/fashion/fashion-material-detail.webp"
+            alt="Close detail of a garment's collar and fabric from the azraa catalogue"
+            width="1000"
+            height="1300"
+            loading="lazy"
+          />
+        </figure>
+        <figure class="campaign__figure" data-reveal style="--reveal-delay: 0.16s">
+          <img
+            src="/images/fashion/fashion-campaign-story.webp"
+            alt="Footwear and leather accessories from the azraa catalogue"
+            width="1300"
+            height="820"
+            loading="lazy"
+          />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight gallery">
+    <div class="wrap">
+      <figure class="gallery__figure" data-reveal>
+        <img
+          src="/images/fashion/fashion-lifestyle-campaign.webp"
+          alt="A grid of azraa apparel from the azraa.store catalogue"
+          width="1600"
+          height="1000"
+          loading="lazy"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap cta__inner" data-reveal>
+      <p class="eyebrow eyebrow--on-dark">Fashion Division</p>
+      <h2 class="cta__h2">Continue to azraa</h2>
+      <p class="cta__p">For products, pricing and wholesale enquiries, proceed to the official azraa storefront.</p>
+      <div class="cta__actions">
+        <a href="https://azraa.store" target="_blank" rel="noopener" class="btn btn--on-dark ext">Visit azraa.store</a>
+        <a href="/companies" class="btn btn--ghost-on-dark">Our Businesses</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .f-hero {
+    position: relative;
+    min-height: 78vh;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    background: var(--dark-bg);
+  }
+
+  .f-hero__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 60% 50%;
+  }
+
+  .f-hero__scrim {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(9, 9, 9, 0.85) 0%, rgba(9, 9, 9, 0.72) 45%, rgba(9, 9, 9, 0.3) 75%, rgba(9, 9, 9, 0.1) 100%),
+      linear-gradient(0deg, rgba(9, 9, 9, 0.55) 0%, rgba(9, 9, 9, 0.15) 45%, rgba(9, 9, 9, 0.05) 65%, rgba(9, 9, 9, 0.2) 100%);
+  }
+
+  .f-hero__inner {
+    position: relative;
+    z-index: 1;
+    max-width: 38rem;
+    padding-bottom: 5.5rem;
+    padding-top: 9rem;
+  }
+
+  .eyebrow--on-dark {
+    color: var(--red-bright);
+  }
+
+  .f-hero__h1 {
+    margin-top: 1rem;
+    color: var(--dark-ink);
+    font-size: clamp(2.5rem, 5vw, 4.25rem);
+    max-width: 46rem;
+  }
+
+  .f-hero__lede {
+    margin-top: 1.3rem;
+    color: var(--dark-ink-dim);
+    font-size: 1.08rem;
+    max-width: 38rem;
+  }
+
+  .f-hero__actions {
+    margin-top: 2rem;
+    display: flex;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+
+  .intro__grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 3.5rem;
+  }
+
+  .intro__h2 {
+    font-size: clamp(2rem, 3.6vw, 3rem);
+    margin-top: 0.8rem;
+    max-width: 34rem;
+  }
+
+  .intro__p {
+    margin-top: 1.1rem;
+    max-width: 32rem;
+  }
+
+  .intro__link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--red);
+    font-weight: 650;
+    text-decoration: none;
+  }
+
+  .intro__facts {
+    display: grid;
+    gap: 1.3rem;
+    align-content: start;
+  }
+
+  .intro__facts div {
+    border-top: 2px solid var(--line-strong);
+    padding-top: 0.6rem;
+  }
+
+  .intro__facts dt {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .intro__facts dd {
+    margin: 0.3rem 0 0;
+    font-size: 0.92rem;
+    color: var(--ink);
+  }
+
+  .intro__facts dd a {
+    color: var(--red);
+    text-decoration: none;
+  }
+
+  .campaign {
+    background: var(--surface-dim);
+  }
+
+  .campaign__h2 {
+    font-size: clamp(1.4rem, 2.6vw, 1.8rem);
+    margin-top: 0.7rem;
+  }
+
+  .campaign__grid {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 1.5rem;
+  }
+
+  .campaign__figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+
+  .campaign__figure img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s var(--ease);
+  }
+
+  .campaign__figure:hover img {
+    transform: scale(1.04);
+  }
+
+  .gallery__figure {
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+
+  .gallery__figure img {
+    width: 100%;
+    height: auto;
+  }
+
+  .cta {
+    background: var(--dark-bg);
+    color: var(--dark-ink-dim);
+  }
+
+  .cta__inner {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    text-align: center;
+    max-width: 38rem;
+    margin: 0 auto;
+  }
+
+  .cta__h2 {
+    margin-top: 0.7rem;
+    color: var(--dark-ink);
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+
+  .cta__p {
+    margin-top: 0.9rem;
+  }
+
+  .cta__actions {
+    margin-top: 1.8rem;
+    display: flex;
+    gap: 0.9rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  @media (max-width: 860px) {
+    .intro__grid,
+    .campaign__grid {
+      grid-template-columns: 1fr;
+    }
+    .campaign__figure--tall {
+      aspect-ratio: 4 / 3;
+    }
+  }
+</style>
